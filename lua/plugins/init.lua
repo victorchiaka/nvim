@@ -4,6 +4,34 @@ return {
     event = "BufWritePre",
     opts = require "configs.conform",
   },
+  {
+    "windwp/nvim-ts-autotag",
+    event = { "BufReadPre", "BufNewFile" },
+    config = function()
+      require("nvim-ts-autotag").setup {
+        opts = {
+          enable_close = true,
+          enable_rename = true,
+          enable_close_on_slash = false,
+        },
+      }
+    end,
+  },
+  {
+    "numToStr/Comment.nvim",
+    opts = {},
+    dependencies = {
+      "JoosepAlviste/nvim-ts-context-commentstring",
+    },
+    lazy = false,
+    config = function()
+      local ts_ctx_comment_string = require "ts_context_commentstring.integrations.comment_nvim"
+
+      require("Comment").setup {
+        pre_hook = ts_ctx_comment_string.create_pre_hook(),
+      }
+    end,
+  },
 
   -- These are some examples, uncomment them if you want to see them work!
   {
