@@ -4,7 +4,7 @@ local options = {
     typescript = { "prettierd" },
     javascriptreact = { "prettierd" },
     typescriptreact = { "prettierd" },
-    svelte = { "prettierd" },
+    svelte = { lsp_format = "prefer" },
     vue = { "prettierd" },
     css = { "prettierd" },
     html = { "prettierd" },
@@ -15,6 +15,7 @@ local options = {
     liquid = { "prettierd" },
     lua = { "stylua" },
     go = { "goimports", "gofmt" },
+    rust = { "rustfmt", lsp_format = "fallback" },
   },
 
   format_on_save = {
