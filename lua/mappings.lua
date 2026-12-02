@@ -4,9 +4,6 @@ require "nvchad.mappings"
 
 local map = vim.keymap.set
 
-map("n", ";", ":", { desc = "CMD enter command mode" })
-map("i", "jk", "<ESC>")
-
 -- General
 map("n", "<leader>n", "<cmd>Neotree filesystem reveal<CR>", { desc = "Neotree reveal" })
 map("n", "<leader>dn", "<cmd>NoiceDismiss<CR>", { desc = "Dismiss Noice Message" })
@@ -20,13 +17,13 @@ map("n", "<leader>rn", vim.lsp.buf.rename, { desc = "LSP rename" })
 map("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "LSP code action" })
 
 -- Telescope
-map("n", "<leader>f", "<cmd>Telescope find_files<CR>", { desc = "Telescope find files" })
-map("n", "<leader>g", "<cmd>Telescope live_grep<CR>", { desc = "Telescope live grep" })
+map("n", "<leader>ff", "<cmd>Telescope find_files<CR>", { desc = "Telescope find files" })
+map("n", "<leader>gg", "<cmd>Telescope live_grep<CR>", { desc = "Telescope live grep" })
 map("n", "<leader>b", "<cmd>Telescope current_buffer_fuzzy_find<CR>", { desc = "Telescope find in current buffer" })
 map("n", "<leader>B", "<cmd>Telescope buffers<CR>", { desc = "Telescope buffers" })
 
 -- Formatting with conform
-map({ "n", "v" }, "<leader>v", function()
+map({ "n", "v" }, "<leader>fm", function()
   require("conform").format()
 end, { desc = "Format with conform" })
 

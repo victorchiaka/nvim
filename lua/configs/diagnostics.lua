@@ -46,6 +46,7 @@ Symbols for my color indicator
     '■'
     '●'
 ]]
--- vim.lsp.document_color.enable(true, nil, {
---     style = "󱓻 ",
--- })
+
+vim.lsp.document_color.enable(true, nil, {
+  style = "󱓻 ",
+})
