@@ -20,7 +20,7 @@ o.showcmd = true
 o.expandtab = true
 o.tabstop = 4
 o.softtabstop = 2
-o.shiftwidth = 4
+o.shiftwidth = 2
 
 o.writebackup = false
 o.swapfile = false
